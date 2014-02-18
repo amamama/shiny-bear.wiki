@@ -3,7 +3,7 @@ libcurl
 マルチプラットフォームにするためにlibcurl+ssl+oauthの利用を検討中
 
 ?:
-[http://curl.haxx.se/libcurl/c/]
+http://curl.haxx.se/libcurl/c/
 
 oauth_sign_array2
 ---
@@ -18,4 +18,4 @@ oauth_sign_array2
 いい実装ないかな
 
 ?:
-[http://d.hatena.ne.jp/sugyan/20100816/1281898747]
+http://d.hatena.ne.jp/sugyan/20100816/1281898747
