@@ -1,3 +1,10 @@
+libcurl
+---
+マルチプラットフォームにするためにlibcurl+ssl+oauthの利用を検討中
+
+?:
+[http://curl.haxx.se/libcurl/c/]
+
 oauth_sign_array2
 ---
 
@@ -9,3 +16,6 @@ oauth_sign_array2
 しかしlibに引数用の関数があるのだからそれを使ったほうがいいか？
 
 いい実装ないかな
+
+?:
+[http://d.hatena.ne.jp/sugyan/20100816/1281898747]
