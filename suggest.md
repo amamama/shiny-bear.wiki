@@ -1,12 +1,3 @@
-libcurl
----
-マルチプラットフォームにするためにlibcurl+ssl+oauthの利用を検討中.
-using-libcurl-verにブランチした．
-windowsでも使用可能か誰かに確認してもらう．
-
-?:
-http://curl.haxx.se/libcurl/c/
-
 oauth_sign_array2
 ---
 
