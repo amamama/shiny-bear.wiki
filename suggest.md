@@ -12,3 +12,12 @@ oauth_sign_array2
 
 ?:
 http://d.hatena.ne.jp/sugyan/20100816/1281898747
+
+ライブラリの初期化、解放
+---
+written by @__pandaman64__
+
+依存ライブラリの初期化、解放処理はライブラリ内に隠蔽されるべきでしょう.  
+隠蔽することでユーザーコードの依存度を減らせますし変更にも強くなります.  
+初期化、解放関数の命名はInitialize/Finalize,Begin/End,Start/End...と沢山あるのでお好みでどうぞ.  
+C言語ライブラリなのでそれらの関数には適切なプレフィックスが必要でしょう,ただハイフンが識別子に使えないのが辛いですね.（ex:bear_init/shiny_bear_begin...）
