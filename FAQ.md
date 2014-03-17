@@ -1,3 +1,5 @@
+よくある質問（まだ一回も質問されてないけど）
+
 全体について
 ---
 ###これ何
@@ -37,3 +39,9 @@ twitter APIはjson formatでデータを返しますが，今は一切ライブ�
 導入手順はここでは紹介しないので，しかるべき手順を踏んでライブラリを入手して下さい．  
 [libcurl](http://curl.haxx.se/libcurl/)  
 [liboauth](http://liboauth.sourceforge.net/)
+
+プログラミング
+---
+###curl_global_init()呼んでも無視されるんだけど．
+bear_init()の中でcurl_global_init(CURL_GLOBAL_DEFAULT)を呼んでいます．
+2回目以降のcurl_global_init()の呼び出しは無視されるので，curl_global_init(CURL_GLOBAL_DEFAULT)で初期化されるのがまずい場合は，bear_init()を呼ぶ前にcurl_global_init()を呼びましょう．
