@@ -23,6 +23,7 @@ struct USER {
     char *screen_name;
 }
 ```
-とでもすべきか．
+とすべきか．
+しかもAPIの個別ページによって，user_idが先かscreen_nameが先かの表記揺れがあるため，対応することが望ましい．
 
 その場合，char[]型を使う際に手間がかかるし，いちいちalloc/freeするのが面倒だ．
