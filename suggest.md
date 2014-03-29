@@ -13,7 +13,7 @@ oauth_sign_array2
 ?:
 http://d.hatena.ne.jp/sugyan/20100816/1281898747
 
-user_idとscreen_name
+user_idとscreen_name，その他
 ---
 user_idとscrren_nameはセットで扱われるべき．
 Twitter APIにおいて，このどちらかのみを引数とするAPIは存在しないため，
@@ -27,3 +27,15 @@ struct USER {
 しかもAPIの個別ページによって，user_idが先かscreen_nameが先かの表記揺れがあるため，対応することが望ましい．
 
 その場合，char[]型を使う際に手間がかかるし，いちいちalloc/freeするのが面倒だ．
+
+同様に，since_idとmax_idも
+```C
+union SINCE_AND_MAX {
+    struct {
+        tweet_id_t since_id;
+        tweet_id_t max_id;
+    }
+    tweet_id_t since_and_max[2];
+}
+```
+のようにできる．
