@@ -12,3 +12,17 @@ oauth_sign_array2
 
 ?:
 http://d.hatena.ne.jp/sugyan/20100816/1281898747
+
+user_idとscreen_name
+---
+user_idとscrren_nameはセットで扱われるべき．
+Twitter APIにおいて，このどちらかのみを引数とするAPIは存在しないため，
+```C
+struct USER {
+    tweet_id_t user_id;
+    char *screen_name;
+}
+```
+とでもすべきか．
+
+その場合，char[]型を使う際に手間がかかるし，いちいちalloc/freeするのが面倒だ．
