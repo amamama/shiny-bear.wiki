@@ -1,3 +1,4 @@
+
 oauth_sign_array2
 ---
 
@@ -39,3 +40,8 @@ union SINCE_AND_MAX {
 }
 ```
 のようにできる．
+
+add_()系とfree()
+---
+add_()系はdefineマクロでまとめられるんじゃなイカ？
+free(p);p=NULL;もマクロでまとめた方がいいじゃなイカ？
