@@ -43,6 +43,7 @@ union SINCE_AND_MAX {
 add_()系とfree()
 ---
 add_()系はdefineマクロでまとめられるんじゃなイカ？
+しかもaddじゃなくてappendじゃなイカ？
 free(p);p=NULL;もマクロでまとめた方がいいじゃなイカ？
 
 ソース分割
