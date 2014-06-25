@@ -60,6 +60,6 @@ alloc_strcat
 strncatの定義が
 ```c
 #include <string.h>
-char *strncat(char * restrict s1,　const char * restrict s2,　size_t n);
+char *strncat(char * restrict s1, const char * restrict s2, size_t n);
 ```
 なんだからalloc_strcatもrestrict修飾子をつけるべきじゃなイカ？
