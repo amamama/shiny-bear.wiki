@@ -53,4 +53,13 @@ http_request()を編集しただけでmakeすると無駄に時間かかるか�
 
 エラー時の返り値
 ---
-正常終了していないのに0が帰るのはおかしくなイカ？とりあえず、return 001や0001みたいに後で変更できるようなユニークな0以外の値にすべきじゃなイカ？
+正常終了していないのに0が帰るのはおかしくなイカ？とりあえず，return 001や0001みたいに後で変更できるようなユニークな0以外の値にすべきじゃなイカ？
+
+alloc_strcat
+---
+strncatの定義が
+```c
+#include <string.h>
+char *strncat(char * restrict s1,　const char * restrict s2,　size_t n);
+```
+なんだからalloc_strcatもrestrict修飾子をつけるべきじゃなイカ？
