@@ -58,8 +58,18 @@ http_request()を編集しただけでmakeすると無駄に時間かかるか�
 alloc_strcat
 ---
 strncatの定義が
-```c
+ ```c
 #include <string.h>
 char *strncat(char * restrict s1, const char * restrict s2, size_t n);
+```    trcatもrestrict修飾子をつけるべきじゃなイカ？
+
+文字列型
+---
+```c
+struct bear_string {
+char *str;
+int length_byte;
+int length_utf8;
+char *lastchar_p;
 ```
-なんだからalloc_strcatもrestrict修飾子をつけるべきじゃなイカ？
+みたいな文字列型を導入すればいいんじゃなイカ？strcatやstrlenも早くなるから高速化にもなるんじゃなイカ？
