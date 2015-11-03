@@ -64,6 +64,7 @@ char *strncat(char * restrict s1, const char * restrict s2, size_t n);
 ```
 となっているんだからalloc_strcatもrestrict修飾子をつけるべきじゃなイカ？
 
+とりあえずwarning出すようにした．
 文字列型
 ---
 ```c
